@@ -1,0 +1,7 @@
+{
+  "name": "RotaCerta",
+  "description": "Um aplicativo de GPS simplificado para navegação em tempo real. Encontre sua localização, pesquise um destino e obtenha a melhor rota com instruções passo a passo.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
